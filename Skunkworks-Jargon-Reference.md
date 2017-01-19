@@ -2,4 +2,4 @@ This is the prototype for a quick-reference guide to C++. The purpose of this wi
 
 Topics in approximate priority sort:
 
-[[C++ Code|C++ Code]]
+[[C++ Code|Cplusplus Code]]
