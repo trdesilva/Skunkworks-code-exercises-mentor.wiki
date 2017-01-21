@@ -7,4 +7,5 @@ Topics in approximate priority sort:
 * [[Memory]]
 * [[Type]]
 * [[Variable]]
+* [[Declaration]]
 * [[Compiler]]
