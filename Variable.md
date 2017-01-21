@@ -1,5 +1,5 @@
 # Overview
-A variable is a container for data that exists in [[memory]]. Variables have four qualities:
+A variable is a container for data that exists in [[memory]]. It allows a program to store information for later user. Variables have four qualities:
  * name (or "identifier"): a label used to refer to the variable
  * [[type]]: a description of what kind of data is contained by the variable
  * [[address|Pointer]]: the variable's location in memory
